@@ -1,0 +1,2 @@
+[functions.delete-video]
+verify_jwt = true
